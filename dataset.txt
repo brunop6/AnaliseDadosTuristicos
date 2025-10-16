@@ -1,0 +1,3 @@
+Dataset de demanda turistica de Belo Horizonte em 2019
+download link -> https://ckan.pbh.gov.br/dataset/98de040a-4634-42fb-b1eb-b32c9f974119/resource/c081aa4a-01e5-433f-a4b9-31662dad7a49/download/dataset_demanda_2019d.csv
+Autoria: Observatório do Turismo de Belo Horizonte, disponível em https://ckan.pbh.gov.br/it/dataset/demanda-turistica
